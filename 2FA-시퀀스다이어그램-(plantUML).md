@@ -1,3 +1,4 @@
+```
 @startuml
 actor 사용자 as User
 participant 클라이언트 as Client  
@@ -81,3 +82,4 @@ else 로그인 성공 (의심스러운 로그인)
     end
 end
 @enduml
+```
